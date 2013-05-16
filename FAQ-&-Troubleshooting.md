@@ -6,7 +6,7 @@ __Q: CoVim broke!!!__
 A: That's not a question, but fair enough. If something does go wrong don't worry, your document should still be there (or at least a few undo's away). But please do file an issue, and if possible screenshot the error message so that we can make CoVim better.
 
 ###FAQ
-__Q: How do I get the fasted experience?__  
+__Q: How do I get the fastest experience?__  
 A: For best performance, run CoVim on localhost and ssh onto the server remotely. Any lag will happen within your ssh session, but all communication between clients will remain on that one server.
 
 __Q: How do files work with CoVim? Are we all editing one file? Our own copies?__  
