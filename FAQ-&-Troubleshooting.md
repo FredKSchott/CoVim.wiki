@@ -1,13 +1,20 @@
-###Troubleshooting
-__Q: Why do I get an import error every time I start Vim?__  
-A: Make sure Vim is using a version of Python that includes Twisted (2.5+), and that it's linking to the right libraries. See [this post](https://github.com/Valloric/YouCompleteMe/issues/241) for more info on debugging & fixing.
+##Troubleshooting
+###First...
+1. Upgrade Vim. Upgrading from an older version can fix some of the wierder issues.
+2. Make sure __everyone__ has the newest version of CoVim, as some updates have broken backwards compatibility.
 
-__Q: CoVim broke!!!__  
-A: That's not a question, but fair enough. If something does go wrong don't worry, your document should still be there (or at least a few undo's away). But please do file an issue, and if possible screenshot the error message so that we can make CoVim better.
+***
 
-###FAQ
+###Then...
+- __I get an import error every time I start Vim__  
+Make sure Vim is using a version of Python that includes Twisted (2.5+), and that it's linking to the right libraries. See [this post](https://github.com/Valloric/YouCompleteMe/issues/241) for more info on debugging & fixing.
+
+- __CoVim broke!!!__  
+If something does go wrong don't worry, your document should still be there (or at least a few undo's away). But please do file an issue, and if possible screenshot the error message so that we can make CoVim better.
+
+##FAQ
 __Q: How do I get the fastest experience?__  
-A: For best performance, run CoVim on localhost and ssh onto the server remotely. Any lag will happen within your ssh session, but all communication between clients will remain on that one server.
+A: For best performance, run CoVim on localhost and ssh onto the server remotely. Any lag will happen within your ssh session, but all communication between clients will remain on that one server. This will be more secure and dependable.
 
 __Q: How do files work with CoVim? Are we all editing one file? Our own copies?__  
 A: CoVim never saves a file. It simply modifies your buffer (whatever's being displayed in the window), so it's up to you to save a copy whenever you like.
