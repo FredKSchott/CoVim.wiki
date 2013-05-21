@@ -1,0 +1,11 @@
+__Q: How do I get the fastest experience?__  
+A: For best performance, run CoVim on localhost and ssh onto the server remotely. Any lag will happen within your ssh session, but all communication between clients will remain on that one server. This will be more secure and dependable.
+
+__Q: How do files work with CoVim? Are we all editing one file? Our own copies?__  
+A: CoVim never saves a file. It simply modifies your buffer (whatever's being displayed in the window), so it's up to you to save a copy whenever you like.
+
+__Q: Does CoVim support any sort of chat?__  
+A: Not yet. You can share messages by typing them into the document, but if you need something more powerful / less messy use Skype, IRC, or any other group chat solution. AIM anyone?
+
+__Q: Why doesn't CoVim support X?__  
+A: New features are being added all the time. Check back in a bit. Or even better, contribute!
