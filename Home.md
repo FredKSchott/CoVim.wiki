@@ -19,6 +19,9 @@ A: New features are being added all the time. Check back in a bit. Or even bette
 
 ***
 
+- __I get an error that mentions a Python file named "threading.py"__  
+Your current build of Vim won't work with CoVim. CoVim uses threading, and modifying the Vim buffer isn't entirely thread-safe. This isn't a problem in most builds, but there are a few common ones that will cause you problems. The most current build (at time of writing) works with CoVim.
+
 - __I get an import error every time I start Vim__  
 Make sure Vim is using a version of Python that includes Twisted (2.5+), and that it's linking to the right libraries. See [this post](https://github.com/Valloric/YouCompleteMe/issues/241) for more info on debugging & fixing.
 
