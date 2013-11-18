@@ -18,7 +18,9 @@ A: New features are being added all the time. Check back in a bit. Or even bette
 2. Make sure __everyone__ has the newest version of CoVim, as some updates have broken backwards compatibility.
 
 ***
-
+- __pip install isn't working__  
+Make sure you have python installed. You can also try installing the python-dev package. See https://github.com/FredKSchott/CoVim/issues/70 for more info.
+ 
 - __I get an error that mentions a Python file named "threading.py"__  
 Your current build of Vim won't work with CoVim. CoVim uses threading, and modifying the Vim buffer isn't entirely thread-safe. This isn't a problem in most builds, but there are a few common ones that will cause you problems. The most current build (at time of writing) works with CoVim.
 
