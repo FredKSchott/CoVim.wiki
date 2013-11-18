@@ -21,7 +21,7 @@ A: New features are being added all the time. Check back in a bit. Or even bette
 - __pip install isn't working__  
 Make sure you have python installed. You can also try installing the python-dev package. See https://github.com/FredKSchott/CoVim/issues/70 for more info.
 
-- __I've installed twisted, but Vim isn't able to find it!__
+- __I've installed twisted, but Vim isn't able to find it!__  
 Check out (this discussion)[https://github.com/Lokaltog/powerline/issues/39] for information on fixing this.
 
 - __I get an error that mentions a Python file named "threading.py"__  
