@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 __Q: How do I get the fastest experience?__  
 A: For best performance, run CoVim on localhost and ssh onto the server remotely. Any lag will happen within your ssh session, but all communication between clients will remain on that one server. This will be more secure and dependable.
 
@@ -11,9 +11,9 @@ A: Not yet. You can share messages by typing them into the document, but if you 
 __Q: Why doesn't CoVim support X?__  
 A: New features are being added all the time. Check back in a bit. Or even better, contribute!
 
-#Troubleshooting
+# Troubleshooting
 
-####First...
+#### First...
 1. Upgrade Vim. Upgrading from an older version can fix some of the wierder issues.
 2. Make sure __everyone__ has the newest version of CoVim, as some updates have broken backwards compatibility.
 
